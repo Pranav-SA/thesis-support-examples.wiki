@@ -19,4 +19,4 @@ assess the current stand of the chaos engineering practice and further strive to
 
 **Note:** Adoption depicts the scale of Chaos Engineering whereas Sophistication is the degree of custom experiments with respect to the system under study and the targets.
 
-![image](https://github.com/Pranav-SA/thesis-support-examples/chaos-research/blob/main/experiments-setup/demo-resources/public/Cmm.jpg)
+![image](https://github.com/Pranav-SA/thesis-support-examples/blob/main/experiments-setup/demo-resources/public/Cmm.jpg)
