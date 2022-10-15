@@ -4,11 +4,11 @@ Chaos Engineering involves several activities which are essential for a systemat
 
 **Note:** Depicted framework is developed from reviewing several case studies of Chaos Engineering and [IBM's](https://www.ibm.com/cloud/architecture/architecture/practices/chaos-engineering-principles/) Chaos Engineering Principles.
 
-![image](https://github.com/Pranav-SA/thesis-support-examples/blob/main/experiments-setup/Demo-resources/public/process_workflow.png)
+![image](https://github.com/Pranav-SA/thesis-support-examples/blob/main/experiments-setup/demo-resources/public/process_workflow.png)
 
 The above image delineates a process workflow with activities in each phase. Another useful framework is presented in [Sample Case Study](https://lup.lub.lu.se/student-papers/search/publication/9026264). The framework is proposed considering the company under study. Still, useful insights can be derived. Find the full framework image below.
 
-![image](https://github.com/Pranav-SA/thesis-support-examples/blob/main/experiments-setup/Demo-resources/public/Framework-Hugo.png)
+![image](https://github.com/Pranav-SA/thesis-support-examples/blob/main/experiments-setup/demo-resources/public/Framework-Hugo.png)
 
 <br>
 
@@ -19,4 +19,4 @@ assess the current stand of the chaos engineering practice and further strive to
 
 **Note:** Adoption depicts the scale of Chaos Engineering whereas Sophistication is the degree of custom experiments with respect to the system under study and the targets.
 
-![image](https://github.com/Pranav-SA/thesis-support-examples/chaos-research/blob/main/experiments-setup/Demo-resources/public/Cmm.jpg)
+![image](https://github.com/Pranav-SA/thesis-support-examples/chaos-research/blob/main/experiments-setup/demo-resources/public/Cmm.jpg)

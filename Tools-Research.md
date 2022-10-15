@@ -30,4 +30,4 @@ It is developed by solo.io. Gloo Shot is relatively new, and it works only on th
 **Chaos Toolkit:**
 Finally, we have Chaos Toolkit. It is very well documented with modules that significantly extend its capabilities. We can use it with or without Kubernetes. We can run experiments against GCP, AWS, Azure, service mesh (Istio in particular), etc. It has a very active community. <br>
 
-![image](https://github.com/Pranav-SA/thesis-support-examples/blob/main/experiments-setup/Demo-resources/public/Which-tool-is-right-V3.svg)
+![image](https://github.com/Pranav-SA/thesis-support-examples/blob/main/experiments-setup/demo-resources/public/Which-tool-is-right-V3.svg)

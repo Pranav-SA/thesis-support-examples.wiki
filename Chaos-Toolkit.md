@@ -1,4 +1,3 @@
->> _*Work in progress*_
 ### Setup
 
 Follow the [guide](https://chaostoolkit.org/reference/usage/install/) to install the toolkit. Further, install the plugin using `pip install -U chaostoolkit-kubernetes`. Also, make sure to work inside the environment.
@@ -31,6 +30,6 @@ Find curated Experiments below for reference and further permutations:<br>
 
 * [Random Chaos](../blob/main/experiments-setup/experiments/exp08-random-chaos/INSTRUCTIONS.md)
 
-**Note:** Some of the above experiments comprise a sample go microservices-based application setup. Optionally, you can use the modified book service [wiki](../blob/main/sample-applications/book/book-wiki.yaml) application as well.
+**Note:** Some of the above experiments comprise a sample go microservices-based application setup. Optionally, you can use the modified book service [wiki](../blob/main/experiments-setup/sample-applications/book/book-wiki.yaml) application as well.
 
-* [Experiment as a job](../blob/main/experiments/exp-k8s-batch-job/INSTRUCTIONS.md): We can also containerize the customizations and extensions on the toolkit to be run as an image from inside the Kubernetes cluster. This allows the users to schedule the experiments by making use of the K8s jobs and assigning cron schedules.  
+* [Experiment as a job](../blob/main/experiments-setup/experiments/exp-k8s-batch-job/INSTRUCTIONS.md): We can also containerize the customizations and extensions on the toolkit to be run as an image from inside the Kubernetes cluster. This allows the users to schedule the experiments by making use of the K8s jobs and assigning cron schedules.  

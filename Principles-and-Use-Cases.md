@@ -72,7 +72,7 @@ _The summary of the process we discussed is as follows._
 1. 	 Confirm the steady-state
 1. 	 Use metrics, dashboards, and alerts to confirm that the system as a whole is behaving correctly.
 
-![image](https://github.com/Pranav-SA/thesis-support-examples/blob/main/experiments-setup/Demo-resources/public/stages.png)
+![image](https://github.com/Pranav-SA/thesis-support-examples/blob/main/experiments-setup/demo-resources/public/stages.png)
 
 ## Use cases for chaos engineering
 There can be numerous permutations and combinations of things that can be done. We hope to uncover how our application reacts in these scenarios. <br>

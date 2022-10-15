@@ -1,4 +1,4 @@
-![image](https://github.com/Pranav-SA/thesis-support-examples/blob/main/experiments-setup/Demo-resources/public/chaos_steps.png)
+![image](https://github.com/Pranav-SA/thesis-support-examples/blob/main/experiments-setup/demo-resources/public/chaos_steps.png)
 
 ### Setup
 
@@ -52,7 +52,7 @@ We can say that MTTF represents an expectation. It sets the amount of time one c
 4. **MTTA**
 MTTA (mean time to acknowledge) is the average time it takes from when an alert is triggered to when work begins on the issue. This metric is useful for tracking the team’s responsiveness and the alert system's effectiveness. 
 
-![image](https://github.com/Pranav-SA/thesis-support-examples/blob/main/experiments-setup/Demo-resources/public/mttr.png)
+![image](https://github.com/Pranav-SA/thesis-support-examples/blob/main/experiments-setup/demo-resources/public/mttr.png)
 
 **Note:** MTTR is all about an organization: it indicates how promptly it reacts when unexpected problems happen. MTBF, on the other hand, is more about assets. It indicates the expected time it takes for a given, repairable item to present issues. MTTF is closely related to MTBF, to the point of being mistaken for it or used interchangeably. The two metrics are, in fact, almost the same, with one major difference. While MTBF refers to repairable items, MTTF refers to the average life span of a nonrepairable asset. So use this metric for things that can’t be replaced. Depending on how one chooses to do it, that can cause a chain reaction that benefits the whole organization. For instance, MTTD (mean time to detect) might be considered the base of all of the other metrics. That makes sense: if it wanted to be able to react to problems quickly (MTTR), improving the expected life span of assets (MTBF) then being able to quickly detect incidents is of paramount importance.
 
@@ -69,4 +69,4 @@ RTO is also another service level objective that is used to set the target expec
 3. **RTA**
 RTA refers to the actual time period elapsed to complete the data recovery and make the storage copy available for application access. While RTO is the estimated value set as a target, RTA is the actual time measured against it. For good data governance and compliance, RTA achieved must be lesser than the RTO set in the Business Continuity /Disaster Recovery plan. In some cases, IT teams simulate a DR-like scenario in a test environment (parallel to and independent of production) and examine the effectiveness of their backup and recovery tool by measuring RTA. If there is a significant time gap between the estimated RTO and actual RTA, one may need to revisit the failover strategy to ensure that the switch from source to target happens faster.
 
-![image](https://github.com/Pranav-SA/thesis-support-examples/blob/main/experiments-setup/Demo-resources/public/image_rpo-modified.jpeg)
+![image](https://github.com/Pranav-SA/thesis-support-examples/blob/main/experiments-setup/demo-resources/public/image_rpo-modified.jpeg)
