@@ -17,7 +17,7 @@ Possible Actions include:
 
 The following image depicts how FIS targets other services through actions using AWS SSM:<br>
 
-![image](https://github.concur.com/pranav-shankar/chaos-research/blob/main/experiments-setup/demo-resources/public/aws_native.png)
+![image](https://github.com/Pranav-SA/thesis-support-examples/blob/main/experiments-setup/demo-resources/public/aws_native.png)
 ### Example
 
 Possible Targets can be identified below example:
